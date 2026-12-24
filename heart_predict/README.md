@@ -1,0 +1,3 @@
+# Heart Disease Prediction Using Machine Learning
+This project focuses on predicting the risk of heart disease using Machine Learning. I developed this application using the K-Nearest Neighbors (KNN) algorithm with Python and Streamlit. It allows users to enter health-related information such as age, cholesterol, blood pressure, chest pain type, and heart rate to generate a prediction. The project includes data preprocessing, feature scaling, and a simple interactive web interface.
+This project helped me gain practical experience in Machine Learning, model implementation, and building web applications using Streamlit.
